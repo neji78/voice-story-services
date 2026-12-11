@@ -1,0 +1,5 @@
+{
+  "max_minutes": 10,
+  "max_upload_mib": 25,
+  "ffmpeg_timeout_seconds": 75
+}
